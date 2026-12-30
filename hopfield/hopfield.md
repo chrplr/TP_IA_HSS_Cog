@@ -11,7 +11,7 @@ an incomplete or corrupted version of one of the memorized state, it
 will restore the original state.
 [Demo](https://www.youtube.com/watch?v=HOxSKBxUVpg).
 
-![](images/Hopfield_network_illustration.png){width="600px"}
+<img src="images/Hopfield_network_illustration.png" width="600" alt="Illustration of a Hopfield network">
 
 # Model
 

@@ -14,7 +14,7 @@ state, and train it to **predict what comes next**. In this session, you
 will build such a network and reproduce the four simulations of the
 [article](https://doi.org/10.1207/s15516709cog1402_1).
 
-![](images/elman_network.png){width="500px"}
+<img src="images/elman_network.png" width="500" alt="Elman network: input and context units feed the hidden units, which feed the output units and are copied back into the context">
 
 # Model
 
